@@ -1,0 +1,37 @@
+/* Education Section */
+.education-section {
+  background: rgba(255, 255, 255, 0.6);
+  padding: 2rem;
+  margin-bottom: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease-in-out;
+}
+
+.education-section:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+  border: 2px solid #a855f7; /* Purple border */
+}
+
+.edu-heading {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1f2937;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.edu-list {
+  list-style-type: none;
+  padding: 0;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.edu-list li {
+  font-size: 1.2rem;
+  margin: 0.5rem 0;
+  color: #374151;
+  text-align: center;
+}
